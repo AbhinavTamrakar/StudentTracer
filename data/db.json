@@ -1,0 +1,106 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@tracer.com",
+      "name": "System Admin",
+      "role": "ADMIN",
+      "password": "password123"
+    },
+    {
+      "id": "2",
+      "email": "faculty@tracer.com",
+      "name": "Dr. Smith",
+      "role": "FACULTY",
+      "password": "password123"
+    },
+    {
+      "id": "3",
+      "email": "student@tracer.com",
+      "name": "John Doe",
+      "role": "STUDENT",
+      "password": "password123"
+    },
+    {
+      "id": "4",
+      "email": "student2@tracer.com",
+      "name": "Jane Smith",
+      "role": "STUDENT",
+      "password": "password123"
+    },
+    {
+      "id": "5",
+      "email": "student3@tracer.com",
+      "name": "Abhinav Tamrakar",
+      "role": "STUDENT",
+      "password": "password123"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "p1",
+      "userId": "3",
+      "employmentStatus": "EMPLOYED",
+      "internshipStatus": "COMPLETED",
+      "company": "F1Soft",
+      "position": "Software Engineer",
+      "salary": "NRs. 60,000",
+      "batch": "2077",
+      "regNo": "5-2-37-123-2017",
+      "facultyStudied": "BE.IT"
+    },
+    {
+      "id": "p2",
+      "userId": "4",
+      "employmentStatus": "UNEMPLOYED",
+      "internshipStatus": "IN-PROGRESS",
+      "batch": "2078",
+      "regNo": "5-2-37-456-2018",
+      "facultyStudied": "BE.Computer"
+    },
+    {
+      "id": "p3",
+      "userId": "5",
+      "employmentStatus": "EMPLOYED",
+      "internshipStatus": "COMPLETED",
+      "company": "LogPoint",
+      "position": "Backend Developer",
+      "salary": "NRs. 55,000",
+      "batch": "2022",
+      "regNo": "2022-01-0119",
+      "facultyStudied": "BE.IT"
+    }
+  ],
+  "records": [
+    {
+      "id": "r1",
+      "studentId": "3",
+      "facultyId": "2",
+      "gpa": 3,
+      "credits": 120,
+      "semester": 8,
+      "attendance": 95,
+      "lastUpdated": "2024-05-18"
+    },
+    {
+      "id": "r2",
+      "studentId": "4",
+      "facultyId": "2",
+      "gpa": 3.51,
+      "credits": 110,
+      "semester": 7,
+      "attendance": 88,
+      "lastUpdated": "2024-05-18"
+    },
+    {
+      "id": "r3",
+      "studentId": "5",
+      "facultyId": "2",
+      "gpa": 4,
+      "credits": 100,
+      "semester": 8,
+      "attendance": 91,
+      "lastUpdated": "2026-05-18"
+    }
+  ]
+}
