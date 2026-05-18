@@ -23,8 +23,8 @@ export default function LoginPage({ searchParams }: { searchParams: { error?: st
       <div className="w-full max-w-md animate-fade-in">
         <div className="premium-card p-8 space-y-8">
           <div className="text-center space-y-2">
-            <h1 className="text-3xl font-bold tracking-tight premium-gradient bg-clip-text text-transparent">
-              Student Tracer
+            <h1 className="text-4xl font-bold tracking-tight text-blue-600">
+              Student Tracer Portal
             </h1>
             <p className="text-slate-500 dark:text-slate-400">
               Sign in to your account
@@ -72,21 +72,6 @@ export default function LoginPage({ searchParams }: { searchParams: { error?: st
               Sign In
             </button>
           </form>
-
-          <div className="pt-4 border-t border-slate-100 dark:border-slate-700">
-            <p className="text-xs text-slate-400 text-center uppercase tracking-widest font-bold mb-4">Sample Credentials</p>
-            <div className="grid grid-cols-1 gap-2">
-              <div className="text-[10px] p-2 rounded bg-slate-50 dark:bg-slate-900 text-slate-500 border border-slate-100 dark:border-slate-800">
-                <span className="font-bold text-indigo-500">ADMIN:</span> admin@tracer.com / password123
-              </div>
-              <div className="text-[10px] p-2 rounded bg-slate-50 dark:bg-slate-900 text-slate-500 border border-slate-100 dark:border-slate-800">
-                <span className="font-bold text-emerald-500">FACULTY:</span> faculty@tracer.com / password123
-              </div>
-              <div className="text-[10px] p-2 rounded bg-slate-50 dark:bg-slate-900 text-slate-500 border border-slate-100 dark:border-slate-800">
-                <span className="font-bold text-amber-500">STUDENTS:</span> student@tracer.com OR student3@tracer.com / password123
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </div>
